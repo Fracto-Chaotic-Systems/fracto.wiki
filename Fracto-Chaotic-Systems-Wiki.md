@@ -1,3 +1,3 @@
-# Welcome to the Fractopedia!
+# Welcome to Fracto!
 
 Fracto is an observational research project, investigating the orbital mechanics of the interior of the Mandelbrot Set.
